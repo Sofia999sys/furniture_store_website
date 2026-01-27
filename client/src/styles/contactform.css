@@ -1,0 +1,81 @@
+.contact-us-block {
+    display: flex;
+    margin-top: 3rem;
+    height: 50vh;
+    width: 100%;
+}
+.contact-us-block .image {
+    width: 50%;
+}
+.contact-form-description {
+    background-color: #F3F0EE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    width: 50%;
+
+}
+.contact-form-description div {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+.contact-form-description p {
+    text-align: center;
+}
+.contact-form-container {
+    background-color: #F3F0EE;
+    width: 50%;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.contact-form-container form {
+    gap: 2rem;
+}
+.contact-form-container input, .contact-form-container textarea {
+    padding: 10px;
+    border-radius: 0;
+    border: none;
+}
+.contact-form-container textarea {
+    width: 100%;
+}
+.contact-form-container .btn-contact-us {
+    background-color: #A9845C;
+    color: #fff;
+    border-radius: 0;
+    padding: 10px 15px;
+}
+.schedule .form-control {
+    width: 20%;
+}
+.schedule .day {
+    width: 4%;
+}
+.schedule .form-label {
+    width: 15%;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+@media (max-width: 767px) {
+    .contact-us-block {
+        display: block;
+    }
+    .contact-form-container {
+        width: 100%;
+    }
+    .contact-us-block .image {
+        display: none;
+    }
+    .contact-form-description {
+        display: none;
+    }
+}

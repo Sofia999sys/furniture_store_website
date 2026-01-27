@@ -1,0 +1,133 @@
+.grid-row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1rem;
+}
+.category-card {
+    height: 40vh;
+    position: relative;
+}
+.category-card .category-name {
+    position: absolute;
+    color: #fff;
+    top: 1.5rem;
+    left: 1rem;
+    font-size: 1.5rem;
+}
+.span-2 {
+    grid-column: span 2;
+}
+.span-3 {
+    grid-column: span 3;
+}
+.product-catalog .side-menu {
+    width: 24%;
+    padding-right: 2rem;
+}
+.product-catalog .products-container {
+    width: 76%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+.line-through-red {
+    text-decoration: line-through;
+    text-decoration-color: #B14101;
+}
+.side-menu .nav-items {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+.side-menu .nav-items .nav-link {
+    color: #3B3937;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.side-menu {
+    display: flex;
+    flex-direction: column;
+}
+.side-menu .nav-items .nav-link.active {
+    color: #B14101;
+}
+.product-image-wrapper {
+    border: 1px solid #DADADA;
+    padding: 2.5rem;
+}
+.product-info {
+    width: 60%;
+    padding-left: 2rem;
+}
+.color-example {
+    width: 3.5rem;
+    height: 3.5rem;
+}
+.counter {
+    border: 1px solid #DADADA;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    height: 3.5rem;
+}
+.counter span {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+.characteristics-block {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #DADADA;
+    padding-bottom: .8rem;
+    padding-top: .8rem;
+    width: 60%;
+
+}
+.characteristic-name {
+    width: 50%;
+}
+.characteristic-value {
+    width: 50%;
+    
+}
+.selected-color {
+    border: 2px solid #3B3937;
+    border-radius: 50%;
+}
+.product-catalog {
+    display: flex;
+}
+.product-sku {
+    margin-left: 1rem;
+    font-weight: 400;
+}
+@media (max-width: 767px) {
+    .grid-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .category-card {
+        height: auto;
+    }
+    .span-2 {
+        grid-column: span 1;
+    }
+    .side-menu {
+        width: 100%;
+    }
+    .side-menu .nav-items {
+        flex-direction: row;
+    }
+    .product-catalog {
+        flex-direction: column;
+    }
+    .product-catalog .products-container {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .price-range {
+        width: 100%;
+    }
+    .price-range .form-control {
+        width: 20vw;
+    }
+}

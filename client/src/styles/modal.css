@@ -1,0 +1,149 @@
+.delete-product-modal {
+    padding: 1rem;
+    border: 2px solid #a9845c;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 25vh;
+    z-index: 9999;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #a9845c;
+    border-radius: 6px;
+    gap: 1.5rem;
+    border-radius: 6px;
+    box-shadow: 2px 4px 5px 0 rgba(0, 0, 0, 0.3);
+    
+}
+.product-edit-modal {
+    padding: 1rem;
+    border: 2px solid #a9845c;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    background-color: #fff;
+    color: #a9845c;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.delete-product-btn, .edit-product-btn {
+    background-color: #a9845c;
+    color: #fff;
+}
+.edit-product-btn {
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.cancel-btn {
+    color: #a9845c;
+}
+.order-modal-overlay, .payment-modal-overlay, .confirm-payment-modal-overlay, .error-notification-overlay, .success-notification-overlay, .confirm-application-modal-overlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3b3937c5;
+}
+.order-modal, .payment-modal, .confirmPaymentModal, .error-notification-modal, .success-notification-modal, .confirmApplicationModal {
+    padding: 2rem;
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #F3F0EE;
+    position: relative;
+}
+.error-notification-modal {
+    background-color: #e06060;
+    color: #fff;
+    width: 50vw;
+}
+.success-notification-overlay {
+    background-color: #3b393752;
+}
+.success-notification-modal {
+    background-color:rgb(81, 211, 155);
+    color: #fff;
+}
+.order-modal {
+    background-color: #fff;
+}
+.payment-modal {
+    background-color: rgb(47, 45, 45);
+    color: #fff;
+}
+.confirmPaymentModal {
+    background-color: #fff;
+}
+.payment-modal .purchase-btn {
+    color: #fff;
+    background-color: brown;
+    text-transform: none;
+    border-radius: 0;
+    width: 50%;
+}
+.payment-modal .form-control {
+    background-color: transparent;
+    color: #F3F0EE;
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid #F3F0EE;
+    outline: none;
+}
+.payment-modal input::placeholder {
+    color: #F3F0EE;
+}
+.payment-modal input:focus {
+    outline: none;
+    box-shadow: none !important;
+}
+.order-modal .title, .order-modal .price, .order-modal .quantity {
+    font-weight: 600;
+}
+.order-img {
+    height: 5.5rem;
+    width: 5.5rem;
+    background-color: #fff;
+    padding: .5rem;
+}
+.order-details {
+    background-color: #FFD6A8;
+    padding: 1rem 2rem 1rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.order-img img {
+    object-fit: contain;
+}
+.order-modal .order-btn {
+    width: 100%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+body.no-scroll {
+    overflow: hidden;
+}
+.closeOrderModalBtn, .closePaymentModalBtn {
+    position: absolute;
+    width: 2.5rem;
+    top: -1rem;
+    right: -3rem;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.close-order-modal-btn, .close-order-modal-btn:active, .close-payment-modal-btn,  .close-payment-modal-btn:active {
+    border: none;
+}

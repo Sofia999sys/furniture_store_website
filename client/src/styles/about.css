@@ -1,0 +1,74 @@
+.our-works-images {
+    position: relative;
+}
+.about-block {
+    display: flex;
+}
+.image-decor {
+    border-radius: 50%;
+    overflow: hidden;
+    width: 15rem;
+    height: 15rem;
+    position: absolute;
+    border: 1px solid gold;
+}
+.image-decor-1 {
+    top: 50%;
+    left: -5rem;
+    transform: translateY(-50%);
+}
+.image-decor-2 {
+    top: -5rem;
+    right: -5rem;
+}
+.image-decor-3 {
+    top: 100%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+}
+.dark-bg h1, .dark-bg h2, .dark-bg h3, .dark-bg h4, .dark-bg h5, .dark-bg p {
+    color: #fff;
+}
+.advantages-block {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    padding-top: 1rem;
+}
+.dark-bg p {
+    line-height: 1.7;
+}
+.border-bottom-white {
+    border-bottom: 2px solid #fff;
+    padding-bottom: 1rem;
+}
+.w-50 {
+    width: 50%;
+}
+@media (max-width: 767px) {
+    .image-decor {
+        display: none;
+    }
+    .about-block {
+        flex-direction: column;
+        width: 100vw;
+    }
+    .w-50 {
+        width: 100%;
+    }
+    .our-works-images .w-50 {
+        width: 100%;
+    }
+    .our-works-images {
+        position: static;
+    }
+    .advantages-block {
+        width: 100%;
+    }
+    img {
+        width: 100%;
+    }
+}

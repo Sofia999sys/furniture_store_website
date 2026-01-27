@@ -1,0 +1,139 @@
+.btn-catalog, .order-details-btn, .publish-btn, .category-btn, .all-categories-btn, .order-btn, .btn-create-attribute, .find-by-sku-btn, .add-characteristics-btn, .save-color-btn, .find-by-sku-btn, .save-contact-info-btn, .save-schedule-btn, .navigate-to-main-btn, .show-filtered-by-price-btn, .reset-btn {
+    background-color: #A9845C;
+    color: #fff;
+    padding: 10px 20px;
+}
+.order-btn .active, .order-btn:hover, .navigate-to-main-btn .active, .navigate-to-main-btn:hover, .order-details-btn:active, .order-details-btn:hover {
+    color: #fff;
+    background-color: #A9845C;
+    box-shadow: 4px 4px 15px rgba(255, 255, 255, 0.8);
+}
+.publish-btn:active, .publish-btn:hover, .btn-create-attribute:active, .btn-create-attribute:hover, .find-by-sku-btn:active, .find-by-sku-btn:hover, .add-characteristics-btn:active, .add-characteristics-btn:hover, .save-color-btn:active, .save-color-btn:hover, .save-contact-info-btn:active, .save-contact-info-btn:hover, .save-schedule-btn:active, .save-schedule-btn:hover, .order-btn:active, .order-btn:hover, .order-product-btn:active, .order-product-btn:hover, .reset-btn:hover, .reset-btn:active, .show-filtered-by-price-btn:hover, .show-filtered-by-price-btn:active {
+    color: #fff;
+    background-color: #A9845C;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.5)
+}
+.order-product-btn {
+    background-color: #A9845C;
+    color: #fff;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    border-radius: 0;
+    height: 3.5rem;
+}
+.btn-catalog .nav-link {
+    color: #fff
+}
+.btn-catalog:hover {
+    background-color: #3B3937;
+    border: 1px solid #A9845C;
+}
+.btn-catalog:hover .nav-link {
+    color: #A9845C;
+}
+.btn-catalog:has(.nav-link.active) {
+    background-color: #3B3937;
+    border: 1px solid #A9845C;
+}
+.btn-catalog .nav-link.active, .mark-as-closed-btn {
+    color: #A9845C;
+}
+.save-to-drafts-btn {
+    border: 1px solid grey;
+}
+.btns {
+    width: 35%;
+    background-color: #A9845C;
+    display: flex;
+    align-items: center;
+    padding-left: .5rem;
+}
+.btns .btn {
+    padding: 10px 15px;
+    color: #fff;
+}
+.btns .btn:hover {
+    background-color: #fff;
+    border: none;
+    color: #A9845C;
+    border-radius: 6px;
+}
+.btns .active {
+    background-color: #fff;
+    color: #A9845C;
+}
+
+
+.categories-btns {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+.categories-btns .btn {
+    border: 2px solid #DADADA;
+    border-radius: 0;
+}
+.categories-btns .active {
+    border: 2px solid #3B3937;
+}
+.admin-login-btn {
+    border: 2px solid blue;
+    color: blue;
+}
+.all-articles-btn {
+    border: 1px solid #404040;
+    border-radius: 0;
+    padding: 0px 35px 0px 35px;
+}
+.purchase-btn {
+    text-transform: uppercase;
+    color: #B14101;
+    font-weight: 500;
+    font-size: 1rem;
+}
+.close-burger-sidebar:hover, .close-burger-sidebar:active {
+    color: #A9845C;
+    border: none;
+}
+header .nav-link.active, header .nav-link:hover {
+    color: #A9845C;
+}
+footer .nav-link.active, footer .nav-link:hover {
+    color: #A9845C;
+}
+.charts-btns .active {
+    border: none;
+    border-bottom: 2px solid #A9845C;
+    border-radius: 0;
+    padding-right: 2rem;
+}
+.previous-btn, .next-btn {
+    border: 1px solid #DADADA;
+    color: #404040;
+}
+.change-status-btn, .save-status-btn, .change-delivery-cost-btn, .save-delivery-cost-btn, .change-delivery-time-btn, .save-delivery-time-btn, .mark-as-paid-btn {
+    color: #b11901;
+    border: 1px solid #b11901;
+    border-radius: 0;
+}
+.pages-btns {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    gap: 2rem;
+}
+.pages-btns button {
+    color: #A9845C;
+    border: 1px solid #A9845C;
+}
+.pages-btns button:hover, .pages-btns button:hover {
+    color: #fff;
+    background-color: #A9845C;
+}
+
+@media (max-width: 767px) {
+    .categories-btns {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 1fr;
+        gap: .5rem;
+    }
+}

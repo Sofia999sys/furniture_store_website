@@ -1,0 +1,20 @@
+.general-info-block {
+    background-color: #d3c2b9;
+    width: 40%;
+    padding: 2rem;
+    gap: 2rem;
+}
+.general-info-block p {
+    padding: 0;
+    margin: 0;
+}
+.general-info-block .info {
+    margin-bottom: 1rem;
+}
+.burgundy {
+    color: #B14101;
+    font-weight: 500;
+}
+.map-container {
+    width: 56%;
+}
